@@ -1,16 +1,9 @@
-# [Axel Bellec](https://www.linkedin.com/in/axelbellec/)
+# 👋 Hi, I’m [Axel Bellec](https://www.linkedin.com/in/axelbellec/)
 
-# 👋 hi there
+I’m an applied AI engineer at [Synapse Medicine](https://synapse-medicine.com/fr), based in Bordeaux, France 🇫🇷. I build LLM-powered tools for healthcare and take them from prototype to production.
 
-I'm a software engineer at [Synapse Medicine](https://synapse-medicine.com/fr), specializing in AI to make healthcare smarter and safer. Based in sunny Bordeaux, France 🇫🇷, I build scalable systems that blend data engineering, back-end dev, and cutting-edge AI _like RAG setups, LLM fine-tuning and eval-driven integrations_ to turn complex ideas into real tools for medical pros.
+I work on [MedGPT](https://medgpt.fr/), a medical AI agent that draws on medical databases and web sources to answer questions. My work spans retrieval quality, backend reliability, and the evaluation harness we use to catch regressions before shipping changes.
 
-## current role and how I work  
+I’m always happy to swap notes on LLM evals or collaborate on applied AI projects.
 
-I'm knee-deep in AI projects that enhance medication safety, shipping reliable systems with a focus on real-world impact ([medgpt.fr ↗](https://medgpt.fr/)).  
-Clear problem framing, tight feedback loops, and pragmatic engineering over hype.  
-
-## let's chat!  
-
-Open to AI collabs, code talks, or just sharing trail running tips (yeah, I'm that guy too)  
-→ [github.com/axelbellec](https://github.com/axelbellec)  
-→ [huggingface.co/axelbellec](https://huggingface.co/axelbellec)  
+[LinkedIn](https://www.linkedin.com/in/axelbellec/) · [Hugging Face](https://huggingface.co/axelbellec)
